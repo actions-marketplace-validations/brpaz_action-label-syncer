@@ -1,11 +1,11 @@
 module github.com/brpaz/action-label-syncer
 
-go 1.22
+go 1.25.0
 
 require (
 	github.com/google/go-github/v62 v62.0.0
 	go.uber.org/multierr v1.11.0
-	golang.org/x/oauth2 v0.21.0
+	golang.org/x/oauth2 v0.36.0
 	golang.org/x/sync v0.7.0
 	gopkg.in/yaml.v2 v2.4.0
 )
